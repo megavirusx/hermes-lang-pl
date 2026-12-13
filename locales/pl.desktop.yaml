@@ -1297,10 +1297,6 @@ composer:
   placeholderFollowUp: Napisz wiadomość do asystenta…
   placeholderReconnecting: Ponowne łączenie z Hermesem…
   placeholderStarting: Uruchamianie Hermesa...
-  portalPlaceholders:
-  - Zapytaj {0} o cokolwiek
-  - Zleć {0} zadanie
-  - Zautomatyzuj coś z pomocą {0}
   preparingAudio: Przygotowywanie audio
   previewLabel: Podgląd {0}
   previewUnavailable: Podgląd niedostępny
