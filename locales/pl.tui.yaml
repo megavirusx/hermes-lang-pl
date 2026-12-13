@@ -1,0 +1,1674 @@
+billing:
+  buy:
+    addCardOnPortal: Dodaj kartę na portalu
+    addCardOnce: Dodaj kartę raz na stronie płatności portalu — potem możesz doładować
+      prosto z terminala.
+    addCardThenCheckAgain: Dodaj kartę na stronie płatności portalu, potem wróć i
+      wybierz „sprawdź znowu”.
+    cardFound: '✓ Znaleziono kartę: {0} — wybierz kwotę.'
+    checkAgain: Dodałem — sprawdź znowu
+    checkingForCard: Sprawdzanie karty…
+    customAmount: Własna kwota…
+    enterCustomAmount: 'Wpisz własną kwotę:'
+    hint: ↑/↓ wybierz · 1-{0} szybki wybór · Enter potwierdź · Esc wróć
+    invalidAmount: Niepoprawna kwota.
+    invalidPreset: Niepoprawny preset.
+    noSavedCardLine: Brak zapisanej karty.
+    portalLinkFailed: Nie udało się utworzyć linku do portalu — czy portal jest skonfigurowany?
+    refreshFailed: Nie udało się odświeżyć stanu płatności — spróbuj za chwilę.
+    stillNoCard: Wciąż brak karty — dokończ dodawanie na portalu, potem sprawdź znowu.
+    title: Dodaj środki
+    typingHint: Enter potwierdź · Esc wróć
+  common:
+    back: Wstecz
+    cancel: Anuluj
+    invalid: nieprawidłowe
+    manageOnPortal: Zarządzaj na portalu
+    noSavedCard: Brak zapisanej karty
+    payment: 'Płatność: {0}'
+  confirm:
+    authorization: Potwierdzając, pozwalasz Nous Research na obciążenie twojej karty.
+    hint: ↑/↓ wybierz · Enter potwierdź · Y/N szybko · Esc wróć
+    payNow: Zapłać {0} teraz
+    portalCardCharged: Twoja karta zapisana na portalu zostanie obciążona.
+    title: Potwierdź zakup
+    total: 'Suma: {0}'
+  overview:
+    addFunds: Dodaj środki
+    autoReload: Auto-doładowanie
+    autoReloadOff: 'Auto-doładowanie: wyłączone'
+    autoReloadOn: 'Auto-doładowanie: włączone (poniżej {0} → {1})'
+    card: 'Karta: {0}'
+    hint: ↑/↓ wybierz · 1-{0} szybki wybór · Enter potwierdź · Esc zamknij
+    monthlyLimit: Limit miesięczny
+    needsBillingPermissions: Akcje płatnicze wymagają kogoś z uprawnieniami billingowymi
+      (właściciel, admin, admin finansowy).
+    noCardHint: Brak zapisanej karty — „Dodaj środki” przeprowadzi cię przez dodawanie.
+    org: 'Org: {0}'
+    remoteSpendingOff: Wydatki zdalne wyłączone dla tej org — admin billingowy może
+      włączyć na portalu na stronie Hermes Agent.
+    title: Doładuj · saldo {0}
+  autoReload:
+    aDifferentCard: inna karta
+    agreeAndTurnOn: Zgadzam się i włącz
+    authorization: Potwierdzając, zezwalasz Nous Research na obciążenie {0}, gdy saldo
+      spadnie poniżej progu. Możesz to wyłączyć w każdej chwili tutaj lub w portalu.
+    cardOnFile: 'Zapisana karta: {0}'
+    description: Automatycznie dodawaj środki, gdy saldo jest niskie.
+    distinctCardWarning: ⚠ Auto-doładowanie obciąży {0} — nie twoją zapisaną kartę.
+    hint: ↑/↓ poruszaj · Tab zmień pole · Enter dalej/potwierdź · Esc wróć
+    manageCardOnPortal: Użyj zapisanej karty — zarządzaj w portalu
+    noCardManageOnPortal: 🔴 Brak zapisanej karty — zarządzaj płatnościami w portalu.
+    reloadToError: 'Doładuj do: {0}'
+    reloadToLabel: 'Doładuj saldo do:'
+    reloadToMustExceedThreshold: Kwota docelowa musi być większa niż próg.
+    thresholdError: 'Próg: {0}'
+    thresholdLabel: 'Gdy saldo spadnie poniżej:'
+    title: Auto-doładowanie
+    turnOff: Wyłącz
+    turnedOff: ✅ Auto-doładowanie wyłączone.
+    turnedOn: '✅ Auto-doładowanie włączone: poniżej {0} → doładuj do {1}.'
+    yourCard: twoja karta
+  limit:
+    hint: ↑/↓ wybierz · 1-{0} szybki wybór · Enter potwierdź · Esc wróć
+    noCapVisible: Brak widocznego miesięcznego limitu (zarządzany w portalu).
+    readOnly: Limit miesięczny ustala się w portalu — tutaj tylko podgląd.
+    title: Miesięczny limit wydatków
+    usage: '{0} z {1} wykorzystane w tym miesiącu'
+    usageDefaultCeiling: '{0} z {1} wykorzystane w tym miesiącu (limit domyślny)'
+  stepUp:
+    allow: Zezwól na Wydatki Zdalne
+    allowedResuming: ✓ Wydatki Zdalne dozwolone — zakup zostanie wznowiony.
+    approveInPage: Zatwierdź na stronie, która właśnie się otworzyła.
+    declined: Nie pobrano opłaty. Uruchom /topup, gdy chcesz zezwolić na Wydatki Zdalne.
+    escCancel: Esc anuluj
+    grantedHint: Enter kontynuuj · Esc anuluj
+    grantedTitle: Wydatki Zdalne dozwolone
+    heldHere: Twoje doładowanie {0} czeka tutaj i wznowi się, gdy skończysz.
+    notAllowed: '! Nie udało się zezwolić na Wydatki Zdalne — musi to zatwierdzić
+      osoba z uprawnieniami billingowymi (właściciel, admin lub admin finansowy).
+      Twoja karta nie została obciążona.'
+    notNow: Nie teraz
+    openingBrowser: Otwieranie przeglądarki, by zezwolić na Wydatki Zdalne…
+    pressEnterToResume: Naciśnij Enter, by kontynuować
+    promptBody: By pobrać opłatę z tego terminala, zezwól jednorazowo na Wydatki Zdalne.
+    promptDetail: Otworzy się przeglądarka do autoryzacji, potem doładowanie {0} wznowi
+      się tutaj.
+    promptHint: ↑/↓ wybierz · Enter potwierdź · Y/N szybko · Esc anuluj
+    promptTitle: Konfiguracja jednorazowa
+    readyToFinish: Twoje doładowanie {0} można dokończyć.
+    resuming: Wznawianie doładowania {0}…
+    stillNeedsApproval: '! Wydatki Zdalne wciąż wymagają zatwierdzenia — uruchom /topup,
+      by spróbować ponownie. Twoja karta nie została obciążona.'
+    title: Zezwól na Wydatki Zdalne
+    waitingForBrowser: Czekam na twoją przeglądarkę…
+canonical:
+  controls:
+    compressed: ✓ transkrypt skompresowany
+    compressedStale: skompresowany transkrypt przestarzały; otwórz sesję ponownie
+    identityUnavailable: tożsamość wykonania sesji niedostępna; połącz ponownie przed
+      edycją
+    launchToolsets: 'toolsety ustalone przy starcie sesji: {0}'
+    modelUsage: 'użycie: /model <model> [--provider <provider>] [--session]'
+    notAvailable: /{0} nie dostępne na współdzielonej bramie
+    retryUnsupported: '/retry: retry nie obsługuje mediów ani nieznanych części treści'
+    unsupportedModelOption: 'nieobsługiwana opcja modelu kanonicznego: {0}'
+  images:
+    noOwnerPath: Przesyłanie obrazu nie zwróciło ścieżki właściciela
+    notFound: 'Obraz nie znaleziony: {0}'
+    tooLarge: Obraz przekracza limit 20 MiB
+    unsupported: 'Nieobsługiwany obraz: oczekiwano bajtów PNG, JPEG, GIF lub WebP'
+  launch:
+    invalidToolProgress: 'nieprawidłowe HERMES_TUI_TOOL_PROGRESS: {0}'
+    noSourcePolicy: Brama nie obsługuje polityki sesji {0} — zaktualizuj lub uruchom
+      bramę ponownie
+    noTuiPolicy: Brama nie obsługuje polityki sesji tui — zaktualizuj lub uruchom
+      bramę ponownie
+    unsupportedOptions: 'Brama nie obsługuje opcji startowych TUI: {0}'
+    unsupportedSessionOptions: 'Brama nie obsługuje tych opcji sesji: {0}'
+  queue:
+    clipboardImageFailed: 'obraz ze schowka nie powiodł się: {0}'
+    discardFailed: 'odrzucenie nie powiodło się: {0}'
+    imagesNotRestored: '{0} obraz{count === 1 ? '''' : ''y''} z edytowanego promptu
+      nie przywiązano (szkic się zmienił)'
+    invalidRecord: 'Nieprawidłowy rekord oczekującego wejścia: {0}'
+    journalCleanupFailed: 'wejście dostarczone; czyszczenie dziennika nie powiodło
+      się: {0}'
+    lostRow: '[wstrzymano: zgubiono w restarcie · ↑ wybierz, Ctrl+X odrzuć] {0}'
+    notSavedDraftKept: 'wejście nie zapisane: {0} — szkic zachowany'
+    notSavedQueueKept: 'wejście nie zapisane: {0} — kolejka zachowana'
+    pasteNotApplied: 'wklejenka upuszczona: szkic, do którego wklejano, zniknął'
+    serverRow: '[{0}] {1}'
+    statusInputNotSaved: wejście nie zapisane
+    unconfirmedPrefix: '[niepotwierdzone · Alt+K ponów] '
+    unknownExecution: nieznane wykonanie — Ctrl+X by odrzucić przed ponowieniem
+  submit:
+    admissionNotConfirmed: dopuszczenie niepotwierdzone — wejście zachowane; Alt+K
+      by ponowić z tą samą tożsamością
+    busyTextOnly: zajęte korekty akceptują tylko tekst — obraz zachowany; wyślij z
+      /queue
+    correction: korekta {0}
+    correctionRejected: korekta odrzucona — wejście zachowane
+    deliveryNotResent: doręczenie niepotwierdzone — sprawdź sesję przed wysłaniem
+      nowego wejścia; zachowane wejście nie zostało wysłane ponownie
+    executionUnconfirmed: 'status wykonania niepotwierdzony: {0}'
+    imageNotSubmitted: 'obraz nie zgłoszony: {0} — wejście zachowane'
+    inputRetained: 'wejście zachowane: {0} — Alt+K ponawia to samo zgłoszenie'
+    interruptFailed: 'przerwanie nie powiodło się: {0}'
+    legacyDelivery: trwałe dopuszczenie niedostępne dla tej sesji — używanie doręczenia
+      starszego
+    legacyUnconfirmed: doręczenie starsze niepotwierdzone — wejście zachowane; sprawdź
+      sesję przed wysłaniem nowego wejścia
+    legacyUnconfirmedWith: 'doręczenie starsze niepotwierdzone: {0} — wejście zachowane;
+      sprawdź sesję przed wysłaniem nowego wejścia'
+    startupQuerySwitched: 'zapytanie startowe pominięte: aktywna sesja zmieniła się'
+    statusAdmissionUnconfirmed: dopuszczenie niepotwierdzone
+    statusDeliveryUnconfirmed: doręczenie niepotwierdzone
+    statusImageNotSubmitted: obraz nie zgłoszony
+chatBits:
+  branding:
+    availableSkills: Dostępne Umiejętności
+    availableTools: Dostępne Narzędzia
+    charsSuffix: — {0} znaków
+    commitsBehindOne: '! {0} commit w tyle'
+    commitsBehindOther: '! {0} commitów w tyle'
+    configured: skonfigurowane
+    connected: połączone
+    connecting: łączenie
+    disabled: wyłączone
+    failed: nieudane
+    helpHint: /help dla komend
+    inCategoriesOne: w {0} kategorii
+    inCategoriesOther: w {0} kategoriach
+    lazy: (leniwe)
+    mcpServers: Serwery MCP
+    mcpSummary: '{0} MCP'
+    moreCategories: ({0} więcej kategorii…)
+    moreToolsets: ({0} więcej toolsetów…)
+    noSystemPrompt: Nie załadowano promptu systemowego.
+    runPrefix: ' - uruchom '
+    scanningSkills: skanowanie umiejętności
+    sessionLabel: 'Sesja: '
+    skillsSummary: '{0} umiejętności'
+    systemPrompt: Prompt Systemowy
+    tagFull: Nous Research · Posłaniec Cyfrowych Bogów
+    tagMid: Posłaniec Cyfrowych Bogów
+    toUpdate: ' by zaktualizować'
+    toolsOne: '{0} narzędzie'
+    toolsOther: '{0} narzędzi'
+    toolsSummary: '{0} narzędzi'
+  messageLine:
+    chars: '{0} znaków'
+    emptyToolResult: (puste wyniki narzędzia)
+    systemMessage: (wiadomość systemowa)
+    longMessage: '[długa wiadomość]'
+    pasteSection: 'Wklejony tekst #{0}'
+    pasteSectionHideHint: '{0} linii · klik lub Ctrl+P, by ukryć'
+    pasteSectionShowHint: '{0} linii · klik lub Ctrl+P, by pokazać'
+    response: Odpowiedź
+  thinking:
+    activity: Aktywność
+    agentsHint: (/agents)
+    agentsToMonitor: (/agents do monitorowania)
+    analyzingToolOutput: analiza wyjścia narzędzia…
+    approxTokens: ~{0} tokenów
+    approxTotal: ~{0} łącznie
+    argsHeader: 'Argumenty:'
+    drafting: szkicowanie...
+    progress: Postęp
+    spawnTree: Drzewo spawnu
+    spawned: Uruchomiono
+    spawnedSuffix: d{0} · {1} łącznie
+    statusQueued: w kolejce
+    statusRunning: trwa
+    subagentFallback: Subagent {0}
+    subtreeTools: +{0}t pod
+    thinking: Myślenie
+    tokShort: '{0} tok'
+    toolCalls: Wywołania narzędzi
+    toolsOne: '{0} narzędzie'
+    toolsOther: '{0} narzędzi'
+  entry:
+    dumpFailed: (niepowodzenie)
+    exitingOom: 'hermes-tui: zamykanie, by uniknąć OOM; uruchom ponownie, by wznowić'
+    heapClimbing: 'hermes-tui: sterta szybko rośnie ({0}) — duże wyjście narzędzia
+      lub długa sesja może obciążać pamięć'
+    memoryDump: 'hermes-tui: pamięć {0} ({1}) — automatyczny zrzut sterty → {2}'
+    noTty: 'hermes-tui: brak TTY'
+  queued:
+    editing: ' · edycja {0} · Ctrl+X usuń · Esc anuluj'
+    header: Kolejka ({0})
+    more: …oraz {0} więcej
+  todo:
+    incompleteOne: · nieukończone · {0} wciąż otwarte
+    incompleteOther: · nieukończone · {0} wciąż otwarte lub w toku
+    title: Do zrobienia
+chrome:
+  composer: {}
+  help:
+    commands: {}
+  hints: {}
+  status:
+    resumesWhenSubagentsFinish: {}
+    sessionCount: {}
+connection:
+  connection:
+    authorized: {}
+    failure: {}
+    field: {}
+    header: {}
+    hint: {}
+    notice: {}
+    selector: {}
+    status: {}
+    verb: {}
+  journey:
+    hint: {}
+    notice: {}
+    slice: {}
+  authorized:
+    continue: Kontynuuj
+    hint: Enter lub Esc kontynuuj
+    title: Autoryzowano. Narzędzia niedostępne.
+  failure:
+    expired: Link wygasł.
+    failed: To nie zadziałało.
+  field:
+    required: '{0} jest wymagane.'
+    set: Ustaw
+  header:
+    account: '{0} · {1}'
+    moreToAnswer: Po tej zostanie jeszcze {0} do odpowiedzi.
+  hint:
+    browser: Enter otwórz w przeglądarce · Esc pomiń · Ctrl+C zatrzymaj turę
+    finishing: Esc zamknij · Ctrl+C zatrzymaj turę
+    form: ↑/↓ lub Tab poruszaj · ←/→ wybierz · Enter potwierdź · Esc pomiń · Ctrl+C
+      zatrzymaj turę
+    retry: ←/→ wybierz · Enter potwierdź · Esc pomiń · Ctrl+C zatrzymaj turę
+    working: Esc pomiń · Ctrl+C zatrzymaj turę
+  namedAccount: Hermes nazwał to konto {0} {1}. Możesz zmienić nazwę w każdej chwili.
+  notice:
+    answerNotDelivered: Ta odpowiedź nie dotarła do Hermesa. Spróbuj ponownie.
+    browserDidNotOpen: Przeglądarka się nie otworzyła. Skopiuj link powyżej.
+    restartFailed: Hermes nie mógł tego uruchomić ponownie. Spróbuj ponownie.
+  selector:
+    skip: Pomiń
+    tryAgain: Spróbuj ponownie
+  status:
+    finishing: Dokańczanie…
+    pending: Oczekiwanie…
+    working: Praca…
+  verb:
+    authorize: Autoryzuj
+    connect: Połącz
+    enable: Włącz
+    install: Zainstaluj
+    reconnect: Połącz ponownie
+connectors:
+  add:
+    name: Nazwij nowe konto {0}
+    nameHint: Enter połącz · Esc anuluj
+    noApps: Żaden konektor nie jest dostępny do dodania.
+    pickApp: Dodaj konto do której aplikacji?
+    pickHint: ↑/↓ wybierz · Enter wybierz · Esc anuluj
+  empty: Brak kont konektorów. Naciśnij a by dodać.
+  errorLine: 'błąd: {0}'
+  hint: r zmień nazwę · a dodaj · c połącz ponownie · x usuń · Tab wycofane · Esc/q
+    zamknij
+  hintHealthy: r zmień nazwę · a dodaj · x usuń · Tab wycofane · Esc/q zamknij
+  link:
+    hint: Enter otwórz w przeglądarce · Esc przestań czekać
+    reconnectTitle: Połącz ponownie konto {0} {1}
+    starting: Startowanie…
+    title: Połącz konto {0} {1}
+    waiting: Czekam na zakończenie w przeglądarce…
+  loading: ładowanie kont…
+  notice:
+    browserDidNotOpen: Przeglądarka się nie otworzyła. Skopiuj link wyżej.
+    connected: Konto {0} {1} połączone.
+    nameInvalid: Użyj 1-32 małe litery, cyfry lub -, zaczynając od litery lub cyfry.
+    nameTaken: Ta nazwa jest już używana.
+    notConnected: '{0} nie połączył się. Spróbuj znowu.'
+    removed: Usunięto konto {0} {1}.
+    renamed: Zmieniono nazwę na {1} ({0}).
+    retiredNoReconnect: Wycofane konto nie może zostać połączone ponownie. Dodaj inne
+      konto.
+    stopped: Przestano czekać. Link wciąż działa do wygaśnięcia.
+    waitEnded: 'Przestano czekać: link wygasł. Lista pokazuje stan konta.'
+  remove: {}
+  retiredFolded: '{0} wycofanych (Tab by pokazać)'
+  retiredShown: '{0} wycofanych pokazanych (Tab by ukryć)'
+  status:
+    active: aktywne
+    expired: wygasłe
+    failed: nieudane
+    inactive: nieaktywne
+    pending: oczekujące
+    retired: wycofane
+    revoked: odwołane
+  title: Konta konektorów
+  unnamedTag: (bez nazwy)
+content:
+  faces:
+    face01: (｡•́︿•̀｡)
+    face02: (◔_◔)
+    face03: (¬‿¬)
+    face04: ( •_•)>⌐■-■
+    face05: (⌐■_■)
+    face06: (´･_･`)
+    face07: ◉_◉
+    face08: (°ロ°)
+    face09: ( ˘⌣˘)♡
+    face10: ヽ(>∀<☆)☆
+    face11: ٩(๑❛ᴗ❛๑)۶
+    face12: (⊙_⊙)
+    face13: (¬_¬)
+    face14: ( ͡° ͜ʖ ͡°)
+    face15: ಠ_ಠ
+  fortunes:
+    fortune01: jesteś jeden czysty refaktoring od przejrzystości
+    fortune02: mała zmiana nazwy dzisiaj zapobiega ogromnemu bugowi jutro
+    fortune03: twoja następna wiadomość commita będzie nieskazitelna
+    fortune04: przypadek brzegowy, który ignorujesz, jest już rozwiązany w twojej
+      głowie
+    fortune05: minimalny diff, maksymalny spokój
+    fortune06: dzisiaj faworyzuje śmiałe usunięcia nad nowymi abstrakcjami
+    fortune07: odpowiedni helper jest już w twojej bazie kodu
+    fortune08: wypchniesz zanim nadmyślenie nadgonisz
+    fortune09: testy zaraz uratują twoje przyszłe ja
+    fortune10: twoje instynkty słusznie podejrzewają tę jedną gałąź
+  legendaryFortunes:
+    legendary01: 'legendarny drop: naprawa w jednej linii, za pierwszym razem'
+    legendary02: 'legendarny drop: każdy flaky test przechodzi czysto'
+    legendary03: 'legendarny drop: twój diff uczy sam siebie'
+  setup:
+    actions: Akcje
+    exitRow: wyjdź i uruchom `hermes setup` ręcznie
+    footer: W dashboardzie strona Modeli ustawia domyślny profilu; w Desktop to Ustawienia
+      -> Modele.
+    intro: Hermes potrzebuje dostawcę modelu zanim TUI może wystartować sesję.
+    modelRow: wybierz model (potrzebuje sesji — dodaj dostawcę najpierw)
+    setupRow: uruchom kreatora pierwszej konfiguracji w miejscu (dodaje dostawcę)
+    title: Wymagana Konfiguracja
+  verbs:
+    browser: przeglądanie
+    clarify: pytanie
+    create_file: tworzenie
+    delegate_task: delegowanie
+    delete_file: usuwanie
+    execute_code: wykonanie
+    image_generate: generowanie
+    list_files: listowanie
+    memory: zapamiętywanie
+    patch: poprawianie
+    read_file: czytanie
+    run_command: uruchamianie
+    search_code: szukanie
+    search_files: szukanie
+    terminal: terminal
+    web_extract: ekstrakcja
+    web_search: szukanie
+    write_file: zapisywanie
+gatewayMsg:
+  agents:
+    workingNudge: subagenci pracują · /agents by obserwować na żywo
+  billing:
+    enterCode: 'Jeśli zostaniesz poproszony, wpisz kod: {0}'
+    openLinkRemoteSpending: '💳 Otwórz ten link by zezwolić na Wydatki Zdalne:'
+  clarify:
+    timedOut: przekroczono limit czasu
+  error:
+    unknown: nieznany błąd
+  goal:
+    complete: ✓ cel ukończony
+    continuing: ↻ cel kontynuowany
+    paused: ⏸ cel wstrzymany
+  moa:
+    aggregating: 'MoA: agregowanie…'
+    refs: 'MoA: refs {0}/{1}'
+  protocol:
+    noise: 'szum protokołu: {0}'
+    noiseDetected: wykryto szum protokołu · /logs by sprawdzić
+  startup:
+    commandCatalogUnavailable: 'katalog komend niedostępny: {0}'
+    imageAttachFailed: 'dołączenie obrazu startowego nie powiodło się: {0}'
+    querySkipped: 'zapytanie startowe pominięte: brak aktywnej sesji'
+  status:
+    forgingSession: kuwanie sesji…
+    protocolWarning: ostrzeżenie protokołu
+    recoveringSession: odzyskiwanie sesji…
+    resumingMostRecent: wznawianie najnowszej…
+  voice:
+    noSpeechLimit: 'głos: nie wykryto mowy 3 razy, tryb ciągły zatrzymany'
+    stopPhrase: 'głos: fraza stop — czat głosowy zakończony'
+  wake:
+    failed: 'wake: {0}'
+    otherProfile: 'fraza wake dla profilu ''{0}'' — uruchom: hermes -p {0} --tui'
+hubs:
+  agentControls:
+    loadingTranscript: Ładowanie transkryptu na żywo…
+    notQueued: 'Nie w kolejce: dziecko skończyło lub nie przyjmuje już wskazówek.'
+    notQueuedError: 'Nie w kolejce: {0}'
+    queued: W kolejce dla dziecka — zastosowane przy następnej granicy narzędzia.
+    queueing: Kolejkowanie…
+    steerHint: Enter kolejkuj · Esc wróć · szkic w głównym kompozerze zachowany
+    steerIntro: Wskazówki trafiają do kolejki przy kolejnej granicy narzędzia; obecna
+      praca nie jest przerywana.
+    steerTitle: Steruj {0}
+    transcriptRefreshFailed: Nie udało się odświeżyć transkryptu na żywo.
+    transcriptTitle: Transkrypt na żywo
+    transcriptUnavailable: Transkrypt na żywo niedostępny; dziecko mogło się skończyć.
+      Postęp i wyjście pozostają poniżej.
+    truncatedPrefix: '[ostatnie 16 KiB]'
+  agents:
+    caps: limity d{0}/{1}
+    detail:
+      apiCalls: wywołania API
+      depth: głębia
+      elapsed: upłynęło
+      filesMore: …+{0} więcej
+      iteration: iteracja
+      model: model
+      reasoningSuffix: ' · {0} rozumowanie'
+      subtree: poddrzewo
+      subtreeTokens: tokeny poddrzewa
+      subtreeValueOne: '{0} agent · d{1} · ⚡{2}'
+      subtreeValueOther: '{0} agentów · d{1} · ⚡{2}'
+      tokens: tokeny
+      tokensValue: '{0} wej · {1} wyj'
+      tools: narzędzia
+      toolsValue: '{0} (poddrzewo {1})'
+      toolsets: toolsety
+    diff:
+      agents: agenci
+      baseline: A · bazowy
+      candidate: B · kandydat
+      delta: Δ
+      depth: głębia
+      duration: czas
+      subtitle: bazowy vs kandydat · esc/q zamknij
+      title: Replay diff
+      tokens: tokeny
+      tools: narzędzia
+    empty: Brak subagentów w tej turze. Użyj delegate_task by wypełnić drzewo.
+    filter:
+      all: wszystkie
+      failed: nieudane
+      leaf: liście
+      running: trwające
+    flash:
+      killFailed: 'zabicie nie powiodło się: {0}'
+      killing: zabijanie {0}
+      killingSubtreeOne: zabijanie poddrzewa · {0} węzeł
+      killingSubtreeOther: zabijanie poddrzewa · {0} węzłów
+      liveTurn: tura na żywo
+      notFound: 'nie znaleziono: {0}'
+      pauseFailed: wstrzymanie nie powiodło się
+      replay: replay · {0}/{1}
+      replayLocked: tryb replay — sterowanie zablokowane
+      spawningPaused: spawnowanie wstrzymane
+      spawningResumed: spawnowanie wznowione
+      turnFinished: tura zakończona · sprawdzaj swobodnie · q by zamknąć
+    hint:
+      controls: ' · e steruj · t tail · x stop · X poddrzewo · p {0}'
+      controlsLocked: ' · sterowanie zablokowane'
+      detail: ↑↓/jk scroll · PgUp/PgDn strona · g/G góra/dół · Esc/← wróć do listy{0}
+        · q zamknij
+      footerLive: Enter/t tail · d detal · e steruj · x stop · Esc wróć
+      footerReplay: Enter/d detal · e steruj · x stop · Esc wróć
+      history: ' · [ / ] historia {0}/{1}'
+      list: ↑↓/jk poruszaj · g/G góra/dół · {0}{1} · s sort:{2} · f filtr:{3}{4} ·
+        q zamknij
+      listNavLive: Enter tail · d/→ detal
+      listNavReplay: Enter/→ detal
+      pause: wstrzymaj
+      resume: wznów
+    inheritModel: dziedzicz
+    processes: Procesy
+    section:
+      budget: Budżet
+      files: Pliki
+      output: Wyjście
+      progress: Postęp
+      summary: Podsumowanie
+      toolCalls: Wywołania narzędzi
+    sort:
+      depthFirst: kolejność spawnu
+      durationDesc: najwolniej
+      status: status
+      toolsDesc: najbardziej zajęci
+    status:
+      completed: ukończone
+      error: błąd
+      failed: nieudane
+      interrupted: przerwane
+      queued: w kolejce
+      running: trwające
+      timeout: limit czasu
+    subagentFallback: subagent
+    timeline: Oś czasu
+    title:
+      finishedAt: ' · zakończono {0}'
+      lastTurn: Ostatnia tura
+      pausedSuffix: ' · ⏸ wstrzymano'
+      replay: Replay {0}/{1}
+      spawnTree: Drzewo spawnu
+  agentsPanel:
+    collapsedHint: ' · Ctrl+T rozwiń · Ctrl+R przywróć'
+    done: '{0} gotowe'
+    expandedHint: ' · Ctrl+T rozwiń · Ctrl+R zwiń'
+    liveAgents: '{0} agentów na żywo'
+    moreHidden: ' · +{0} więcej'
+    processes: Procesy
+    procs: '{0} procesy'
+    procsDone: '{0} gotowe'
+    running: '{0} trwa'
+  list:
+    errorLine: 'błąd: {0}'
+    moreAbove: ' ↑ {0} więcej'
+    moreBelow: ' ↓ {0} więcej'
+  plugins:
+    allScope: wszystkie {0} wtyczek
+    bundledSuffix: ' · +{0} bundled (Tab)'
+    bundledTag: ' [bundled]'
+    empty: brak zainstalowanych wtyczek
+    hintClose: Esc/q zamknij
+    hintList: ↑/↓ wybierz · Enter/Space przełącz · Tab user/all · 1-9,0 szybkie ·
+      Esc/q zamknij
+    installHint: 'instaluj: hermes plugins install owner/repo'
+    loading: ładowanie wtyczek…
+    status:
+      disabled: wyłączone
+      notEnabled: nie włączone
+    title: Centrum Wtyczek
+    updating: aktualizowanie…
+    userScope: '{0} wtyczek użytkownika'
+  skills:
+    categoryRow: '{0} · {1} umiejętności'
+    emptyCategory: brak umiejętności w tej kategorii
+    hintActions: i przeinspekcjonuj · x reinstaluj · Enter/Esc wróć · q zamknij
+    hintCancel: Esc/q anuluj
+    hintCategory: ↑/↓ wybierz · Enter otwórz · 1-9,0 szybkie · Esc/q anuluj
+    hintSkill: ↑/↓ wybierz · Enter otwórz · 1-9,0 szybkie · Esc wróć · q zamknij
+    hintSkillEmpty: Esc wróć · q zamknij
+    installing: instalowanie…
+    loading: ładowanie umiejętności…
+    loadingOne: ładowanie…
+    pathLine: 'ścieżka: {0}'
+    selectCategory: wybierz kategorię
+    skillCount: '{0} umiejętność(-ości)'
+    title: Centrum Umiejętności
+lib:
+  common: {}
+libText:
+  agentRows:
+    agent: agent
+    resultReady: wynik gotowy
+    starting: Startowanie…
+  attachments:
+    imageToken: '[[ Obraz {0} ]]'
+  billingDialog:
+    dismiss: Odrzuć
+    limitCreditsAdd: Albo doładuj kredyty /topup.
+    limitCreditsBoth: Albo doładuj kredyty i włącz Keep Going w /topup.
+    limitCreditsUse: Albo włącz Keep Going w /topup by użyć swoich kredytów.
+    limitOpenTopup: Otwórz /topup
+    limitSwitchTo: Przełącz na {0}
+    limitTitle: Limit osiągnięty
+    nousDetail: Twoje saldo kredytów Nous wyczerpało się — doładuj by kontynuować.
+    nousTitle: Brak kredytów Nous
+    openBillingPage: Otwórz stronę płatności
+    providerDetail: '{0} zgłasza, że Twoje kredyty lub płatności wyczerpały się.'
+    providerTitle: Brak kredytów · {0}
+    switchProvider: Przełącz dostawcę
+    topUp: Doładuj
+    yourProvider: twój dostawca
+  completion:
+    unavailable: uzupełnienie niedostępne
+    unavailableMeta: niedostępne
+  gateway:
+    error: 'błąd bramy: {0}'
+    attachUrlChanged: adres dołączania bramy zmieniony
+    closed: brama zamknięta
+    exited: brama zakończona
+    exitedWithCode: brama zakończona ({0})
+    restarting: restart bramy
+    websocketClosed: websocket bramy zamknięty
+    websocketClosedDuringConnect: websocket bramy zamknięty podczas łączenia ({0})
+    websocketClosedWithCode: websocket bramy zamknięty ({0})
+    websocketConnectionFailed: połączenie z websocketem bramy nie powiodło się
+    websocketStartupFailed: start websocketa bramy nie powiódł się
+    websocketUnavailable: websocket bramy niedostępny
+  messages:
+    backgroundAgentWorkFinished: praca agenta w tle skończona
+    backgroundAgentsFinishedOne: '{0} agent w tle skończył'
+    backgroundAgentsFinishedOther: '{0} agentów w tle skończyło'
+    backgroundProcessFinished: proces w tle skończony
+    longMessage: '{0} [długa wiadomość]'
+    messageFallback: (wiadomość)
+    modelChanged: model zmieniony
+    personalityChanged: osobowość zmieniona
+    resumedInterruptedTurn: wznowiono przerwaną turę
+  subagentTree:
+    agentsOne: '{0} agent'
+    agentsOther: '{0} agentów'
+    tokens: '{0} tok'
+    toolsOne: '{0} narzędzie'
+    toolsOther: '{0} narzędzi'
+  terminalParity:
+    appleTerminal: Wykryto Apple Terminal · użyj /paste dla fallbacku obrazów ze schowka,
+      i spróbuj Ctrl+A / Ctrl+E / Ctrl+U jeśli Cmd+←/→/⌫ jest przepisywane
+    ideSetup: Wykryto terminal {0} · uruchom /terminal-setup dla najlepszej parzystości
+      Cmd+Enter / undo
+    remote: Wykryto sesję SSH · tekst ze schowka może mostkować przez OSC52, ale obrazy
+      ze schowka i lokalne ścieżki zrzutów ekranu wciąż zależą od maszyny uruchamiającej
+      Hermesa
+    tmux: Wykryto tmux · kopiowanie/wklejanie ze schowka używa passthrough gdy dostępne;
+      allow-passthrough poprawia niezawodność OSC52
+  terminalSetup:
+    addedOne: Dodano {0} skrót terminala {1}
+    addedOther: Dodano {0} skrótów terminala {1}
+    alreadyConfigured: Skróty terminala {0} już skonfigurowane.
+    configureFailed: 'Nie udało się skonfigurować skrótów terminala {0}: {1}'
+    conflicts: 'Istniejące skróty terminala byłyby w konflikcie w {0}: {1}'
+    keybindingsNotArray: 'keybindings.json {0} nie jest tablicą JSON: {1}'
+    migratedOne: zmigrowano {0} starsze skróty do kodowania CSI u
+    migratedOther: zmigrowano {0} starszych skrótów do kodowania CSI u
+    mustRunLocally: Konfiguracja terminala {0} musi być uruchomiona na maszynie lokalnej,
+      nie w sesji SSH.
+    noSupportedIde: 'Nie wykryto wspieranego IDE terminala. Wspierane: VS Code, Cursor,
+      Windsurf.'
+    readFailed: 'Nie udało się przeczytać keybindings {0}: {1}'
+    settingsPathUnknown: Nie można ustalić ścieżki ustawień {0} na tej platformie.
+    summaryIn: '{0} w {1}'
+  text:
+    argsLabel: Argumenty
+    clarifyAnswered: ✓ {0} → {1}
+    clarifyHead: pytam ({0} pytań)
+    clarifyReason: ({0})
+    clarifyUnanswered: · {0} (bez odpowiedzi)
+    errorLabel: Błąd
+    omittedChars: '[{0}; pominięto {1} znaków]'
+    omittedLinesChars: '[{0}; pominięto {1} linii / {2} znaków]'
+    pasteLinesChip: '[{0} linii]'
+    resultLabel: Wynik
+    showingLiveTail: pokazywany live tail
+overlays:
+  overlay:
+    prompt:
+      approval:
+        noun: {}
+        summary: {}
+        window: {}
+  prompt:
+    approval:
+      noun: {}
+      summary: {}
+      window: {}
+pickers:
+  common:
+    error: 'błąd: {0}'
+    filter: 'filtr: {0}'
+    invalidResponse: 'nieprawidłowa odpowiedź: {0}'
+    moreAbove: ' ↑ {0} więcej'
+    moreBelow: ' ↓ {0} więcej'
+    typeToFilter: wpisz by filtrować
+  model:
+    disconnect:
+      disconnecting: rozłączanie…
+      hint: y/Enter potwierdź · n/Esc anuluj
+      reauthLater: Możesz uwierzytelnić się ponownie, wybierając to znowu.
+      removesCredentials: To usuwa zapisane poświadczenia dla {0}.
+      title: Rozłączyć {0}?
+    effort:
+      hint: ↑/↓ wybierz · Enter przełącz · Esc wróć · q zamknij
+      subtitle: '{0} · stosowane ze przełączeniem (ten sam zasięg) · Esc wróć'
+      title: Poziom rozumowania (krok 3/3)
+    escQCancelHint: Esc/q anuluj
+    failedToSaveKey: nie udało się zapisać klucza
+    key:
+      empty: (puste)
+      hint: Enter zapisz · Ctrl+U wyczyść · Esc wróć
+      pasteBelow: Wklej swój klucz API poniżej (zapisane do ~/.hermes/.env)
+      saving: zapisywanie…
+      title: Skonfiguruj {0}
+    loading: ładowanie modeli…
+    modelStage:
+      emptyHint: Esc wróć · q zamknij
+      hint: ↑/↓ wybierz · Enter dalej · Esc wyczyść/wróć · q zamknij
+      noMatches: żaden model nie pasuje do filtra
+      noneListed: żaden model nie wymieniony dla tego dostawcy
+      subtitle: '{0} · Esc wróć'
+      title: Wybierz model (krok 2/3)
+      unknownProvider: (nieznany dostawca)
+    noProviders: brak dostępnych dostawców
+    pasteKeyToActivate: wklej {0} by aktywować
+    persist:
+      label: 'utrwalaj: {0}'
+      onlySuffix: ' tylko'
+      scopeGlobal: globalnie
+      scopeSession: sesja
+      toggleHint: ' · ^g przełącz'
+    plan:
+      largeFootnote: Duże modele też używają twojego miesięcznego limitu dużych modeli.
+      levels:
+        free: Darmowy
+        top_tier: Duży
+      limitNames:
+        day: dzienny
+        month: miesięczny
+        top_tier: miesięczny duży-model
+        week: tygodniowy
+      limitReached: '{0} limit osiągnięty'
+      limitThenCredits: płatne modele teraz używają kredytów (płać za użycie)
+      limitThenCreditsLarge: Duże modele teraz używają kredytów (płać za użycie)
+      limitThenWait: tylko modele Darmowe do tego czasu
+      limitThenWaitLarge: Duże modele wstrzymane do tego czasu
+      resetsIn: resetuje się za {0}
+      sectionOther: Inne modele
+      sectionRecommended: Polecane
+    provider:
+      current: 'Obecny: {0}'
+      filterHint: wpisz by filtrować · ↑/↓ wybierz
+      hint: ↑/↓ wybierz · Enter wybierz · ^d rozłącz · Esc wyczyść/wróć · q zamknij
+      modelCountOne: '{0} model'
+      modelCountOther: '{0} modele'
+      needsSetup: (wymaga konfiguracji)
+      noKey: (brak klucza)
+      noMatches: żaden dostawca nie pasuje
+      subtitle: Pełne ID modeli w następnym kroku · Enter by kontynuować
+      title: Wybierz dostawcę (krok 1/3)
+      unknown: (nieznane)
+      warning: 'ostrzeżenie: {0}'
+    reasoning:
+      keepCurrent: Zachowaj obecny poziom
+      none: brak (wyłącz rozumowanie)
+    runHermesModelToConfigure: uruchom `hermes model` by skonfigurować
+  pet:
+    adopting: przyjmowanie…
+    escCancelHint: Esc anuluj
+    hint: ↑/↓ wybierz · Enter przyjmij · wpisz by filtrować · Esc anuluj
+    loading: ładowanie pupów…
+    noMatches: żaden pup nie pasuje do "{0}"
+    noneAvailable: żaden pup niedostępny
+    officialTag: ' · oficjalny'
+    petCountOne: '{0} pup'
+    petCountOther: '{0} pupy'
+    title: Pupy
+  session:
+    age:
+      daysAgo: '{0}d temu'
+      today: dzisiaj
+      yesterday: wczoraj
+    counts: '{0} na żywo · {1} do wznowienia'
+    currentOrDefault: obecny/domyślny
+    draftModel: 'model: {0}'
+    errors:
+      alreadyClosed: sesja już zamknięta
+      couldNotLoadResumable: nie udało się załadować sesji do wznowienia
+      notAttached: ten widok nie jest podpięty pod tę sesję — nic nie zamknięto
+    hint:
+      close: ' zamknij'
+      delete: ' usuń'
+      model: ' model'
+      move: ' przenieś · '
+      new: ' nowa · '
+      newRowLabel: 'Nowy wiersz:'
+      refresh: ' odśwież · '
+      resumableLabel: 'Do wznowienia:'
+      resume: ' wznów · '
+      sessionRowLabel: 'Wiersz sesji:'
+      start: ' startuj · '
+      switch: ' przełącz · '
+      typePrompt: ' wpisz prompt · '
+    liveSessionsOne: '{0} sesja na żywo'
+    liveSessionsOther: '{0} sesje na żywo'
+    loading: ładowanie sesji…
+    modelUnknown: model?
+    newRowMarker: +nowa
+    noOtherSessions: brak innych sesji — Enter na +nowa by wystartować
+    promptLabel: 'prompt › '
+    row:
+      closing: zamykanie…
+      current: obecna
+      deleting: usuwanie…
+      draft: ✎ szkic
+      messageCount: '{0} wiad'
+      new: nowa
+      pressDAgain: naciśnij d znowu by usunąć
+      startNew: Uruchom nową sesję na żywo
+      untitled: (bez tytułu)
+    selectNewPrefix: 'Wybierz '
+    selectNewSuffix: ' by wpisać prompt'
+    status:
+      idle: bezczynny
+      starting: startowanie
+      waiting: oczekiwanie
+      working: praca
+    title: Sesje
+secure:
+  secret:
+    forEnvVar: dla {0}
+  sudo:
+    title: wymagane hasło sudo
+  vault:
+    codeHint: wpisywany tylko do strony · nigdy nie pokazywany modelowi · Esc pomija
+    codeTitle: Kod weryfikacyjny dla {0}
+    saveIdentifierHint: email lub nazwa użytkownika · hasło następne · Esc lub puste
+      pomija zapis
+    savePasswordHint: ukryte · zaszyfrowane na tej maszynie dla {0} · nigdy nie pokazane
+      modelowi
+    savePasswordTitle: Hasło dla {0}
+    saveTitle: Zapisz logowanie do {0}
+    unlockHint: hasło główne · ukryte · idzie tylko do CLI managera · Esc zostawia
+      zablokowane
+    unlockTitle: Odblokuj {0} na tę sesję
+session:
+  approval:
+    approved: zatwierdzono ({0})
+    denied: odmówiono
+  common:
+    interpolationFailed: 'nie wysłano: {!…} nie mogło się uruchomić ({0}) — wejście
+      zachowane'
+    invalidResponse: 'nieprawidłowa odpowiedź: {0}'
+  handoff:
+    exitedWithCode: hermes {0} zakończony z kodem {1}
+    launchError: 'błąd uruchamiania hermes: {0}'
+    launching: uruchamianie `hermes {0}`…
+    stillNoProvider: wciąż brak skonfigurowanego dostawcy
+  input:
+    codeSkipped: kod weryfikacyjny dla {0} pominięty
+    dashboardNewSession: rozpoczynam świeży czat dashboard…
+    failedToOpenEditor: nie udało się otworzyć edytora
+    failedToOpenEditorWith: 'nie udało się otworzyć edytora: {0}'
+    loginNotSaved: logowanie dla {0} nie zapisane
+    secretCancelled: wpisywanie sekretu anulowane
+    sudoCancelled: sudo anulowane
+    vaultStaysLocked: '{0} zostaje zablokowane'
+    voiceError: 'błąd głosu: {0}'
+    voiceModeOff: 'głos: tryb wyłączony — włącz /voice on'
+    voiceStillTranscribing: 'głos: wciąż transkrybuję; spróbuj za chwilę'
+    yoloNeedsSession: yolo potrzebuje aktywnej sesji
+    yoloOff: yolo wyłączone
+    yoloOn: yolo włączone
+    yoloToggleFailed: nie udało się przełączyć yolo
+  lifecycle:
+    backgroundFinished: sesja w tle "{0}" skończyła turę · Ctrl+X by przełączyć
+    backgroundWaiting: sesja w tle "{0}" czeka na twoją odpowiedź · Ctrl+X by przełączyć
+    failedToSetTitle: 'nie udało się ustawić tytułu sesji: {0}'
+    interruptBeforeSwitch: przerwij obecną turę przed próbą {0}
+    newLiveSessionStarted: nowa sesja na żywo wystartowała
+    sessionTitleSet: 'tytuł sesji ustawiony: {0}'
+    switchSessions: przełącz sesje
+    titleQueuedSuffix: ' (zakolejkowane podczas inicjalizacji sesji)'
+  main:
+    clarifyQuestionsOne: '{0} pytanie'
+    clarifyQuestionsOther: '{0} pytania'
+    failedToStartLiveSession: nie udało się wystartować nowej sesji na żywo
+    invalidModelSwitchResponse: 'nieprawidłowa odpowiedź: przełączenie modelu'
+    modelSwitched: model → {0}
+    skipped: (pomino)
+    voiceOff: głos wyłączony
+    voiceOn: głos włączony
+    voiceRec: ● NAG
+    voiceStt: ◉ STT
+    voiceTtsSuffix: ' [tts]'
+    widgetFailedToLoad: 'widget {0} nie załadował się: {1}'
+    widgetLive: widget /{0} jest na żywo — wpisz /{0} by otworzyć
+    widgetRemoved: widget /{0} usunięty (plik usunięty)
+  request:
+    dangerousCommand: niebezpieczna komenda
+  status:
+    approvalNeeded: potrzebne zatwierdzenie
+    closingSession: zamykanie sesji…
+    interrupting: przerwanie…
+    reconnecting: ponowne łączenie…
+    restarting: restart…
+    resuming: wznawianie…
+    saveLogin: zapisz logowanie dla {0}
+    secretInputNeeded: potrzebne dane tajne
+    setupRequired: wymagana konfiguracja
+    setupRunning: konfiguracja trwa…
+    startingAgent: uruchamianie agenta…
+    stopped: zatrzymano
+    sudoPasswordNeeded: potrzebne hasło sudo
+    switchingSession: przełączanie sesji…
+    unlockVault: odblokuj {0}
+    verificationCode: kod weryfikacyjny dla {0}
+    waitingForInput: oczekiwanie na dane wejściowe…
+  turn:
+    interrupted: przerwano
+slash:
+  rpc: {}
+slashCmd:
+  core:
+    clear:
+      cancelLabel: Nie, kontynuuj
+      confirmClear: Tak, wyczyść sesję
+      confirmNew: Tak, wystartuj nową sesję
+      detail: To kończy obecną rozmowę i czyści transkrypt.
+      forgingSession: kuwanie sesji…
+      newSessionStarted: nowa sesja wystartowała
+      previousKeptRunning: nowa sesja wystartowała · poprzednia wciąż trwa w tle (Ctrl+X
+        by przełączyć)
+      switchSessions: przełącz sesje
+      titleClear: Wyczyścić obecną sesję?
+      titleNew: Wystartować nową sesję?
+    copy:
+      clipboardFailed: kopiowanie do schowka nie powiodło się — spróbuj HERMES_TUI_FO
+      copiedCharsOne: skopiowano {0} znak
+      copiedCharsOther: skopiowano {0} znaki
+      copied: skopiowano do schowka
+      failed: 'kopiowanie nie powiodło się: {0}'
+      nothingToCopy: nie ma czego kopiować — najpierw rozpocznij rozmowę
+      sentOsc52: wysłano sekwencję kopiowania OSC52 (wymagana obsługa w terminalu)
+      usage: 'użycie: /copy [numer]'
+    density:
+      state: gęstość {0}
+      usage: 'użycie: /density [on|off|toggle]'
+    details:
+      current: 'szczegóły: {0}{1}'
+      reset: reset
+      section: 'szczegóły {0}: {1}'
+      sectionUsage: 'użycie: /details [hidden|collapsed|expanded|reset]'
+      usage: 'użycie: /details [hidden|collapsed|expanded|cycle] lub /details [hidden|collapsed|expanded|reset]'
+    fortune:
+      usage: 'użycie: /fortune [random|daily]'
+    help:
+      connectors: zarządzaj kontami konektorów (zmień nazwę, dodaj inne, połącz ponownie,
+        usuń)
+      detailsGlobal: ustaw globalny tryb widoczności szczegółów agenta
+      detailsSection: nadpisz jedną sekcję (myślenie/narzędzia/subagenci/aktywność)
+      dialogTest: otwórz przykładowy dialog overlay z fałszywym tłem
+      fortune: pokaż losową lub dzienną lokalną przysłowię
+      gridTest: otwórz interaktywną demo siatki widgetów
+      skillCommandsAvailable: '{0} komend umiejętności dostępnych — /skills by przeglądać'
+      tuiSection: TUI
+    mouse:
+      tracking: śledzenie myszy {0}
+      usage: 'użycie: /mouse [on|off|toggle|wheel|buttons|all]'
+    quit:
+      dashboardDisabled: wyjście wyłączone w hostowanym czacie dashboard — użyj /new
+        by wystartować świeżą sesję
+    redraw:
+      done: ui przerysowane
+    status:
+      empty: (brak statusu)
+      noActiveSession: brak aktywnej sesji
+      pageTitle: Status
+    title:
+      current: 'tytuł: {0}'
+      noActiveSession: brak aktywnej sesji
+      none: brak ustawionego tytułu
+      queuedSuffix: ' (zakolejkowane podczas inicjalizacji sesji)'
+      set: 'tytuł sesji ustawiony: {0}{1}'
+      usage: 'użycie: /title '
+    update:
+      dashboardDisabled: aktualizacja wyłączona w hostowanym czacie dashboard — środowisko
+        hostowane zarządzane osobno
+      exiting: wyjście z TUI by uruchomić aktualizację...
+    battery:
+      state: Wskaźnik baterii {0}
+      statusLive: Wskaźnik baterii {0} — obecnie {1} {2}%
+      statusNoBattery: Wskaźnik baterii {0} — nie wykryto baterii na tej maszynie
+      usage: 'użycie: /battery [on|off|status]'
+    busy:
+      compressing: Sesja jest zajęta — trwa /compress; uruchom /{0}, gdy się skończy.
+      replying: Sesja jest zajęta — Hermes wciąż odpowiada. Najpierw zatrzymaj bieżącą
+        odpowiedź (przycisk Stop lub Ctrl+C w terminalu), potem uruchom /{0}.
+    focus:
+      disabled: widok skupienia wyłączony
+      enabled: widok skupienia włączony — tylko twój prompt i końcowa odpowiedź
+      statusOff: widok skupienia wyłączony
+      statusOn: widok skupienia włączony — tylko twój prompt i końcowa odpowiedź
+      usage: 'użycie: /focus [on|off|status]'
+    history:
+      empty: (puste)
+      hermesTag: 'Hermes #{0}'
+      noConversation: brak rozmowy
+      pageTitle: Historia
+      toolCallsOne: ({0} wywołanie narzędzia)
+      toolCallsOther: ({0} wywołań narzędzi)
+      youTag: 'Ty #{0}'
+    logs:
+      none: brak logów bramy
+      pageTitle: Logi
+    paste:
+      usage: 'użycie: /paste'
+    prompt:
+      editorFailed: 'błąd edytora: {0}'
+    queue:
+      alreadyStarted: Element {0} kolejki już wystartował; wykona się tak, jak wysłano.
+      clearedOne: Usunięto {0} prompt z kolejki.
+      clearedOther: Usunięto {0} promptów z kolejki.
+      countOne: '{0} wiadomość w kolejce'
+      countOther: '{0} wiadomości w kolejce'
+      empty: Kolejka jest pusta.
+      gatewayFifo: Brama wykonuje prompty w kolejności wysłania; zamiast tego edytuj
+        lub usuń któryś.
+      moveOutOfRange: 'Pozycja poza zakresem. Obecny rozmiar: {0}'
+      moved: Przeniesiono element {0} na {1}.
+      notFound: 'Nie znaleziono elementu {0}. Obecny rozmiar: {1}'
+      pendingHeader: 'Kolejka ({0} oczekuje):'
+      queued: 'w kolejce: „{0}”'
+      removed: 'Usunięto element {0}: {1}'
+      updated: 'Zaktualizowano element {0}: {1}'
+      usage: 'użycie: /queue <prompt> | /queue list | /queue edit N <prompt> | /queue
+        rm N | /queue move OD DO | /queue clear'
+      usageAdd: 'użycie: /queue add <prompt>'
+      usageEdit: 'użycie: /queue edit <numer> <nowy prompt>'
+      usageMove: 'użycie: /queue move <od> <do>'
+      usageRemove: 'użycie: /queue rm <numer>'
+    retry:
+      nothing: nie ma czego ponowić
+    rewind:
+      cancelled: ↺ Przewinięcie anulowane; nic nie usunięto.
+      done: przewinięto do promptu {0} (usunięto {1} wiadomości)
+      editNotSent: '↺ Edycja nie wysłana: sesja zmieniła się przed przewinięciem,
+        więc nic nie usunięto (↑ przywraca tekst)'
+      editNotSentUnknown: '↺ Edycja nie wysłana: sesja zmieniła się w trakcie przewijania,
+        więc mogła zostać zastosowana; sprawdź tę sesję (↑ przywraca tekst)'
+      forked: rozgałęziono przed promptem {0} — edytuj prompt i wyślij Enterem
+      imagesKeptAsNotes: 'Nie udało się ponownie dołączyć {0} obrazów: pliki bramy
+        są nieczytelne na tej maszynie, więc notatki obrazów zostają w tekście'
+      noPrevious: Brak poprzedniej wiadomości do edycji.
+      nothing: nie ma do czego wracać
+      unsupported: /rewind wymaga współdzielonej bramy (hermes serve)
+    save:
+      failed: zapis nie powiódł się
+      legacyRefused: 'nie zapisano: ta brama nie udostępnia eksportu /save (starsza
+        brama lub sidecar bez uprawnień sesji), więc nie może zapisać oczyszczonej,
+        nazwanej ani md/html kopii. Połącz się z bramą, do której należy sesja, lub
+        ją zaktualizuj, albo użyj zwykłego /save, by zapisać surowy JSON na hoście
+        bramy.'
+      noActiveSession: brak aktywnej sesji — nie ma czego zapisywać
+      noConversation: brak rozmowy
+      saved: 'Zapisano rozmowę w: {0}'
+      savedOnHost: 'Zapisano rozmowę jako surowy JSON na hoście bramy: {0}'
+    statusbar:
+      state: Pasek statusu {0}
+      usage: 'użycie: /statusbar [on|off|top|bottom|toggle]'
+    steer:
+      noActiveTurnQueued: 'brak aktywnej tury — zakolejkowano na następną: „{0}”'
+      queued: 'wskazówka zakolejkowana — dotrze po następnym wywołaniu narzędzia:
+        „{0}”'
+      rejected: wskazówka odrzucona — brak aktywnej tury, zakolejkowano na następną
+      usage: 'użycie: /steer <prompt>'
+    terminalSetup:
+      failed: 'konfiguracja terminala nie powiodła się: {0}'
+      restartIde: uruchom ponownie terminal IDE, by nowe skróty zaczęły działać
+      usage: 'użycie: /terminal-setup [auto|vscode|cursor|windsurf]'
+    undo:
+      nothing: nie ma czego cofnąć
+      undidOne: cofnięto {0} wiadomość
+      undidOther: cofnięto {0} wiadomości
+  ops:
+    agents:
+      paused: delegacja · wstrzymano
+      resumed: delegacja · wznowiono
+      stateActive: aktywne
+      statePaused: wstrzymano
+      status: delegacja · {0} · limity d{1}/{2}
+    browser:
+      checking: sprawdzanie Chromium-family browser remote debugging pod {0}...
+      connected: 'przeglądarka połączona: {0}'
+      connectedLive: Przeglądarka połączona z live Chromium-family browser przez CDP
+      disconnected: przeglądarka rozłączona
+      endpoint: 'Endpoint: {0}'
+      nextCallUsesEndpoint: następne wywołanie narzędzia przeglądarki użyje tego endpointu
+        CDP
+      notConnected: przeglądarka nie połączona (spróbuj /browser connect lub ustaw
+        browser.cdp_url w config.yaml)
+      urlUnavailable: (url niedostępny)
+      usage: 'użycie: /browser [connect|disconnect|status] [url] · trwałe: ustaw browser.cdp_url
+        w config.yaml'
+    reloadEnv:
+      reloadedOne: przeładowano .env ({0} zmienna zaktualizowana)
+      reloadedOther: przeładowano .env ({0} zmiennych zaktualizowanych)
+    reloadMcp:
+      complete: przeładowanie kompletne
+      confirmRequired: /reload-mcp wymaga potwierdzenia
+      reloaded: Serwery MCP przeładowane
+      reloadedAlways: Serwery MCP przeładowane · przyszłe /reload-mcp uruchomią się
+        bez potwierdzenia
+    replay:
+      archivedTitle: Zarchiwizowane
+      noneOnDisk: brak zarchiwizowanych drzew spawnu na dysku dla tej sesji
+      subagentsLabel: '{0} subagentów'
+      indexOutOfRange: 'replay: indeks poza zakresem 1..{0} · użyj /replay list dla
+        dysku'
+      noneThisSession: brak ukończonych drzew spawnu w tej sesji · spróbuj /replay
+        list
+      snapshotEmpty: zrzut pusty lub nieczytelny
+      usageLoad: 'użycie: /replay load <ścieżka>'
+    rollback:
+      diffTitle: Diff cofania
+      failed: 'cofanie nie powiodło się: {0}'
+      failedDeletes: '⚠️ Nie usunięto (zostawiono na miejscu): {0}'
+      keptOversize: '↷ Zachowano (za duże dla punktów kontrolnych, brak kopii do przywrócenia):
+        {0}'
+      keptUserEdits: '↷ Zachowano twoje ręczne edycje: {0}\nUżyj /rollback --all by
+        przywrócić te też.'
+      listTitle: Punkty kontrolne cofania
+      morePaths: ' (+{0} więcej)'
+      noChanges: brak zmian od tego punktu kontrolnego
+      noMetadata: (brak metadanych)
+      noSession: brak aktywnej sesji — nic do cofnięcia
+      noneFound: nie znaleziono punktów kontrolnych
+      notEnabled: punkty kontrolne nie włączone
+      restored: 'cofanie przywróciło {0}: {1}'
+      restoredDetail: przywrócono
+      unknownError: nieznany błąd
+      usageDiff: 'użycie: /rollback diff '
+      workspaceTarget: workspace
+    stop:
+      stoppedOne: zatrzymano {0} proces w tle
+      stoppedOther: zatrzymano {0} procesów w tle
+    pluginsUpdate:
+      current: = już aktualna
+      failed: ✗ niepowodzenie
+      needsReview: '! wymaga sprawdzenia'
+      none: Brak aktualizacji wtyczek do zastosowania.
+      review: Sprawdź je przez `hermes plugins update <name>` w terminalu.
+      running: sprawdzanie aktualizacji zainstalowanych wtyczek…
+      skipped: '{0} pominięto: {1}'
+      title: 'Aktualizacje wtyczek:'
+      updated: ✓ zaktualizowano
+    reloadSkills:
+      pageTitle: Przeładuj umiejętności
+      reloaded: Umiejętności przeładowane
+    replayDiff:
+      unresolved: 'replay-diff: nie udało się rozwiązać indeksów · historia ma {0}
+        wpisów'
+      usage: 'użycie: /replay-diff <a> <b>  (np. /replay-diff 1 2 dla dwóch ostatnich)'
+    skills:
+      browseMore: /skills browse {0} po więcej
+      browseTitle: Przeglądaj umiejętności
+      browseTitlePage: Przeglądaj umiejętności — str. {0}
+      fetching: pobieranie umiejętności społeczności (6 źródeł, może potrwać ~15 s)…
+      inspectTitle: Umiejętność
+      installFailed: instalacja nie powiodła się
+      installed: zainstalowano {0}
+      installing: instalowanie {0}…
+      listTitle: Umiejętności
+      noResults: 'brak wyników dla: {0}'
+      noneOnPage: brak umiejętności na stronie {0}
+      noneOnPageWithTotal: brak umiejętności na stronie {0} (łącznie {1})
+      pageOf: strona {0} z {1}
+      rowCategory: Kategoria
+      rowName: Nazwa
+      rowPath: Ścieżka
+      searchTitle: 'Szukaj: {0}'
+      skillsTotal: '{0} umiejętności łącznie'
+      unknownSkill: 'nieznana umiejętność: {0}'
+      usageBrowse: 'użycie: /skills browse [strona]  (strona musi być liczbą dodatnią)'
+      usageInspect: 'użycie: /skills inspect <nazwa>'
+      usageInstall: 'użycie: /skills install <nazwa lub URL>'
+      usageSearch: 'użycie: /skills search <zapytanie>'
+    slashWorker:
+      pluginsNoOutput: '/plugins: brak wyjścia'
+      pluginsTitle: Wtyczki
+      skillsNoOutput: '/skills: brak wyjścia'
+      skillsTitle: Umiejętności
+      toolsNoOutput: '/tools: brak wyjścia'
+      toolsTitle: Narzędzia
+      warning: 'ostrzeżenie: {0}'
+    tools:
+      builtinExample: 'wbudowany toolset: /tools {0} web'
+      disabled: 'wyłączone: {0}'
+      enabled: 'włączone: {0}'
+      mcpExample: 'narzędzie MCP: /tools {0} github:create_issue'
+      missingServers: 'brakujące serwery MCP: {0}'
+      sessionReset: Sesja zresetowana. Nowa konfiguracja narzędzi jest aktywna.
+      unknownToolsets: 'nieznane toolsety: {0}'
+      usage: 'użycie: /tools {0} <nazwa> [nazwa ...]'
+  session:
+    bg:
+      started: bg {0} wystartowane
+      usage: '/bg '
+    branch:
+      branched: rozgałęziono → {0}
+    btw:
+      answering: btw {0} — odpowiadam ze zrzutu rozmowy
+      usage: '/btw '
+    busy:
+      mode: 'tryb wejścia zajęte: {0}'
+      usage: 'użycie: /busy [queue|steer|interrupt|status]'
+    compress:
+      compressedOne: skompresowano {0} wiadomość
+      compressedOther: skompresowano {0} wiadomości
+      nothing: nic do skompresowania
+      tokSuffix: ' · {0} tok'
+    fast:
+      mode: 'tryb fast: {0}'
+      usage: 'użycie: /fast [normal|fast|ultrafast|status|on|off|toggle]'
+    indicator:
+      current: 'wskaźnik: {0}'
+      switched: wskaźnik → {0}
+      usage: 'użycie: /indicator [{0}]'
+    model:
+      cancel: Anuluj
+      confirmStale: 'Model nie przełączony: sesja się zmieniła zanim potwierdzenie
+        dotarło; uruchom /model znowu.'
+      confirmTitle: Potwierdź przełączenie modelu na {0}
+      deferredRefused: przełączenie modelu na {0} nie powiodło się ({1}); zostaję
+        na obecnym modelu
+      expensiveDetail: Ten model ma niezwykle wysokie znane ceny.
+      expensiveTitle: Drogi wybór modelu
+      invalidResponse: 'błąd: nieprawidłowa odpowiedź: przełączenie modelu'
+      switchAnyway: Przełącz mimo to
+      switched: model → {0}
+      switchedDeferred: model → {0} (stosuje się następna tura)
+    personality:
+      changed: 'osobowość: {0}'
+      changedCleared: 'osobowość: {0} · transkrypt wyczyszczony'
+      defaultValue: domyślny
+    pet:
+      noOutput: '/pet: brak wyjścia'
+      warning: 'ostrzeżenie: {0}
+
+        {1}'
+    reasoning:
+      current: 'rozumowanie: {0}'
+      currentWithDisplay: 'rozumowanie: {0} · wyświetlanie {1}'
+    sessions:
+      busyGuardAction: przełącz sesje
+    skin:
+      current: 'skóra: {0}'
+      defaultValue: domyślna
+      switched: skóra → {0}
+    theme:
+      current: 'motyw: {0}'
+      switched: motyw → {0}
+      usage: 'użycie: /theme'
+    usage:
+      balanceTitle: Saldo
+      compressions: 'Kompresje: {0}'
+      context: 'Kontekst: {0} / {1} ({2} %)'
+      cta: /subscription zmień plan · /topup doładuj saldo
+      freeNote: '> Darmowy · tylko darmowe modele. Uruchom /subscription, by korzystać
+        z płatnych modeli.'
+      freePlan: Darmowy
+      lowBalanceFallback: poniżej 5 $
+      lowNote: '! Niskie saldo · zostało {0}. Uruchom /topup lub /subscription.'
+      noCalls: brak wywołań API
+      nousBalanceTitle: Saldo Nous
+      plan: 'Plan: {0}'
+      planRenews: 'Plan: {0} · odnowienie {1}'
+      rowApiCalls: Wywołania API
+      rowInputTokens: Tokeny wejściowe
+      rowModel: Model
+      rowOutputTokens: Tokeny wyjściowe
+      rowTotalTokens: Tokeny łącznie
+      usageTitle: Użycie
+    verbose:
+      current: 'verbose: {0}'
+    voice:
+      disabled: Tryb głosowy wyłączony.
+      enabled: Tryb głosowy włączony
+      enabledWithTts: Tryb głosowy włączony (TTS włączony)
+      offHint: '  /voice off  wyłącz tryb głosowy'
+      recordHint: '  {0} rozpoczyna/zatrzymuje nagrywanie'
+      requirements: '  Wymagania:'
+      statusMode: '  Tryb:          {0}'
+      statusRecordKey: '  Klawisz nagr.: {0}'
+      statusTitle: Stan trybu głosowego
+      statusTts: '  TTS:           {0}'
+      ttsDisabled: TTS głosowy wyłączony.
+      ttsEnabled: TTS głosowy włączony.
+      ttsHint: '  /voice tts  przełącz wyjście głosowe'
+    yolo: {}
+  debug:
+    heapdump:
+      diagPath: 'diagnostyka: {0}'
+      failed: 'zrzut sterty nie powiódł się: {0}'
+      heapPath: 'zrzut sterty: {0}'
+      unknownError: nieznany błąd
+      writing: zapisywanie zrzutu sterty (sterta {0} · RSS {1})…
+    mem:
+      arrayBuffers: bufory tablic
+      external: zewnętrzne
+      heapTotal: sterta łącznie
+      heapUsed: sterta użyta
+      panelTitle: Pamięć
+      rss: RSS
+      seconds: '{0} s'
+      uptime: czas działania
+    themeInfo:
+      dark: ciemny
+      detectedMode: wykryty tryb
+      light: jasny
+      noReply: (brak odpowiedzi)
+      osc11Background: tło OSC-11
+      panelTitle: Motyw
+      unset: (nie ustawiono)
+    widgetsReload:
+      loaded: 'załadowano: {0}'
+      none: nie znaleziono widgetów użytkownika
+      summary: widgety — {0}
+  setup:
+    setup:
+      done: Konfiguracja ukończona — uruchamianie sesji…
+  subscription:
+    billingUnreachable: Usługa płatności niedostępna — sprawdź połączenie i spróbuj
+      ponownie.
+    manageUrlFailed: Nie udało się utworzyć adresu zarządzania — czy portal jest skonfigurowany?
+    notLoggedIn: Nie zalogowano do portalu Nous — uruchom /portal, by się zalogować,
+      potem /subscription.
+    openBrowserFailedManage: 'Nie udało się otworzyć przeglądarki — otwórz ręcznie
+      stronę subskrypcji: {0}'
+    openBrowserFailedPortal: Nie udało się otworzyć przeglądarki — otwórz {0}, by
+      dokończyć.
+    openingManage: Otwieranie strony subskrypcji w przeglądarce — dokończ tam, potem
+      uruchom /subscription ponownie.
+    openingPortal: Otwieranie portalu w przeglądarce — dokończ tam, potem uruchom
+      /subscription ponownie.
+  topup:
+    charge:
+      authenticationRequired: 🔴 Twój bank wymaga weryfikacji (3DS). Dokończ ją w portalu,
+        by sfinalizować ten zakup.
+      cardDeclined: 🔴 Karta została odrzucona. Spróbuj innej karty w portalu.
+      couldNotCheck: '🔴 Nie udało się sprawdzić obciążenia: {0}'
+      couldNotCheckFallback: błąd
+      creditsFallback: kredyty
+      failedReason: 🔴 Obciążenie nie przeszło ({0}).
+      paymentMethodExpired: 🔴 Karta wygasła. Zaktualizuj ją w portalu.
+      settled: ✅ Dodano {0}.
+      submitted: 💳 Obciążenie wysłane — potwierdzanie rozliczenia…
+      timedOut: 🟡 Po 5 minutach wciąż przetwarzane — to przekroczenie czasu, nie błąd.
+        Sprawdź wkrótce /topup lub portal.
+      unconfirmed: 🟡 Wynik ostatniego obciążenia jest niepotwierdzony — sprawdź saldo/historię,
+        zanim spróbujesz ponownie.
+    error:
+      autoTopUpDisabledFailures: Auto-doładowanie wyłączono po powtarzających się
+        błędach obciążenia. Napraw problem z kartą, potem włącz je ponownie w /topup
+        → Auto-doładowanie.
+      consentRequired: Ta akcja wymaga najpierw jednorazowego potwierdzenia karty
+        i zgody w portalu.
+      generic: 🔴 {0}
+      genericFallback: żądanie płatności nie powiodło się.
+      idempotencyConflict: 🔴 Ten klucz obciążenia użyto już dla innej kwoty. Rozpocznij
+        nowe doładowanie.
+      insufficientScope: Ta akcja wymaga zezwolenia na Wydatki Zdalne. Rozpocznij
+        doładowanie, by je zezwolić, potem spróbuj ponownie.
+      monthlyCapExceeded: 🔴 Osiągnięto miesięczny limit wydatków.
+      monthlyCapExceededRemaining: 🔴 Osiągnięto miesięczny limit wydatków — zostało
+        {0} $ zapasu.
+      noPaymentMethod: 💳 Brak zapisanej karty do obciążeń z terminala. Dodaj ją w
+        portalu (jednorazowe zakupy kredytów nie zapisują karty wielokrotnego użytku).
+      orgAccessDenied: Ten token nie jest powiązany z żadną organizacją, którą zarządzasz.
+        Zaloguj się z właściwą organizacją lub zrób to w portalu.
+      portal: 'Portal: {0}'
+      rateLimited: 🟡 Zbyt wiele obciążeń naraz{0}. To nie jest błąd płatności.
+      remoteSpendingDisabled: Wydatki Zdalne są wyłączone dla tego konta — admin billingowy
+        może je włączyć na stronie Hermes Agent w portalu.
+      retryIn: ' (spróbuj ponownie za ~{0} min)'
+      revokedByAdmin: Admin zatrzymał Wydatki Zdalne dla tego terminala.
+      revokedByYou: Zatrzymałeś Wydatki Zdalne dla tego terminala.
+      revokedReconnect: '{0} Połącz ponownie, by je przywrócić — uruchom /portal,
+        by ponownie autoryzować ten terminal.'
+      roleRequired: Dodawanie środków wymaga uprawnień billingowych (właściciel, admin
+        lub admin finansowy) — albo zrób to w portalu.
+      sessionRevoked: Twoja sesja została wylogowana. Uruchom /portal, by zalogować
+        się ponownie.
+      stripeUnavailable: 🟡 Stripe ma teraz problemy — spróbuj ponownie wkrótce{0}.
+      upgradeCapExceeded: 🔴 Osiągnięto dzienny limit zmian planu (5 na organizację)
+        — spróbuj jutro lub zrób to w portalu.
+    notLoggedIn: 💳 Nie zalogowano do portalu Nous — uruchom /portal, by się zalogować,
+      potem /topup.
+    openingPortal: 'Otwieranie portalu: {0}'
+    validate:
+      invalid: Podaj kwotę w dolarach, np. 100 (maks. 2 miejsca po przecinku).
+      maximum: Maksimum to {0} $.
+      minimum: Minimum to {0} $.
+      notPositive: Kwota musi być większa niż 0 $.
+  wake:
+    disabledInConfig: wyłączone w konfiguracji
+    enabledInConfig: włączone w konfiguracji
+    forPhrase: dla „{0}”
+    listenerOff: 'wake: nasłuch wyłączony{0}'
+    listening: 'wake: nasłuchuje{0}'
+    micSilent: ⚠ mikrofon przekazuje tylko ciszę
+    notOwnerStop: ten interfejs nie posiada nasłuchu
+    notRunning: nie działa
+    notStarted: 'wake: nie uruchomiono — {0}'
+    nothingToStop: 'wake: nie ma czego zatrzymać — {0}{1}'
+    offOwnedBy: 'wake: wyłączony tutaj · nasłuch należy do {0}{1}'
+    ownedBy: należy do {0}
+    reason:
+      disabled: wyłączony (konfiguracja wake_word.enabled)
+      disabledForSurface: ograniczony do innego interfejsu (konfiguracja wake_word.surface)
+      notOwner: inny interfejs posiada nasłuch
+      owned: inny interfejs posiada nasłuch
+      unavailable: niedostępny
+      unknown: nieznany
+    unavailable: 'wake: niedostępny'
+    usage: 'użycie: /wake [on|off|status]'
+    withHint: '{0} — {1}'
+subscription:
+  confirm:
+    blockedFallback: Tej zmiany nie można tu dokonać — zarządzaj nią w portalu.
+    cancelBody: Anulowanie {0} — zostaje aktywne do {1}, potem nie odnowi się.
+    cancelKeepCredits: Zachowujesz pozostałe kredyty za ten okres. Możesz wznowić
+      przed jego końcem.
+    cardCharged: '{0} — karta twojego planu — zostanie obciążona.'
+    cardChargedGeneric: Karta twojego planu zostanie obciążona.
+    chargedNow: Teraz zostanie pobrane {0} (proporcjonalnie).
+    chargedProrated: Teraz zostanie pobrana proporcjonalna kwota.
+    chipChargedNow: płatne teraz
+    chipScheduled: zaplanowane · nie dziś
+    creditsDelta: 'Zmiana miesięcznych kredytów: {0}.'
+    hint: ↑/↓ wybierz · Enter potwierdź · Esc wróć
+    noOp: Już używasz {0} — nic do zmiany.
+    payAndUpgrade: Zapłać {0} i przejdź wyżej teraz
+    scheduleChangeTo: Zaplanuj zmianę na {0}
+    scheduledBody: Zmiana na {0} — obowiązuje od {1}. Nic nie płacisz teraz; do tego
+      czasu zachowujesz obecny plan.
+    titleCancellation: Potwierdź anulowanie
+    titleChange: Potwierdź zmianę planu
+    upgradeNowProrated: Przejdź wyżej teraz (opłata proporcjonalna)
+    upgradeTo: Przejście na {0}.
+    working: Przetwarzanie…
+  overview:
+    cancelSubscription: Anuluj subskrypcję
+    changePlan: Zmień plan
+    creditsPerMonth: ' · {0} $ kredytów/mies.'
+    freeNudge: Płatne modele wymagają subskrypcji. Rozpocznij ją, by z nich korzystać.
+    hint: ↑/↓ wybierz · Enter potwierdź · Esc zamknij
+    keepPlanUndo: Zachowaj {0} (cofnij zmianę)
+    keepUntilThen: Do tego czasu zachowujesz {0} (i przypisane kredyty).
+    lowNudge: Niskie saldo · zostało {0}. Doładuj lub przejdź na wyższy plan, zanim
+      przebieg przerwie się w trakcie.
+    lowNudgeAmountFallback: poniżej 5 $
+    noPortalUrl: 🔴 Brak adresu portalu — zarządzaj subskrypcją w portalu Nous.
+    org: 'Org: {0}'
+    scheduledChange: ⏳ Zaplanowana zmiana
+    startSubscription: Rozpocznij subskrypcję
+    tierRow: '{0} · {1}/mies.'
+  picker:
+    current: 'Obecnie: {0}. Wybierz plan, by zobaczyć efekt przed potwierdzeniem.'
+    downgrade: niższy
+    hint: ↑/↓ wybierz · Enter podgląd · Esc wróć
+    noOtherPlans: Obecnie brak innych planów do zmiany.
+    tierRow: '{0} · {1}/mies. · {2}'
+    title: Zmień plan
+    upgrade: wyższy
+  result:
+    alreadyOn: Już używasz {0}.
+    cancellationScheduled: Zaplanowano — plan pozostaje aktywny do końca okresu rozliczeniowego,
+      potem zostanie anulowany. Dziś nic się nie zmienia.
+    cardDeclinedTryDifferent: Karta została odrzucona — spróbuj innej karty w portalu.
+    changeScheduled: Zaplanowano — plan nie zmienia się dziś. Zachowujesz obecny plan
+      do końca okresu rozliczeniowego, potem nastąpi zmiana.
+    couldNotPreview: Nie można podejrzeć tej zmiany.
+    genericError: Coś poszło nie tak. Spróbuj ponownie lub zrób to w portalu.
+    paymentFailed: Karta została odrzucona. Zaktualizuj metodę płatności w portalu
+      i spróbuj ponownie.
+    requiresAction: Przejście na wyższy plan wymaga dodatkowej weryfikacji (3DS).
+      Dokończ ją w portalu.
+    resumed: Zaplanowana zmiana została cofnięta — pozostajesz na obecnym planie.
+    scopeStillDenied: Wydatki Zdalne nadal nie są aktywne dla tego terminala — autoryzacja
+      nie została przyjęta. Spróbuj ponownie lub wykonaj zmianę w portalu.
+    upgradeUnconfirmed: Nie można potwierdzić przejścia na wyższy plan — twoja karta
+      mogła zostać obciążona. Uruchom /subscription ponownie i sprawdź plan, zanim
+      spróbujesz jeszcze raz.
+    upgraded: Przejście na {0} ukończone. Nowe miesięczne kredyty pojawią się za chwilę.
+    verifyCard: Zweryfikuj kartę w portalu, by dokończyć przejście na wyższy plan.
+  backend: {}
+  credential: {}
+  promptTimeout: {}
+  rpc: {}
+  skills: {}
+  turn:
+    code:
+      auth: {}
+      authPermanent: {}
+      billing: {}
+      billingUnverified: {}
+      contentPolicyBlocked: {}
+      contextOverflow: {}
+      formatError: {}
+      localRuntimeUnavailable: {}
+      modelNotFound: {}
+      overloaded: {}
+      payloadTooLarge: {}
+      providerPolicyBlocked: {}
+      rateLimit: {}
+      serverError: {}
+      sslCertVerification: {}
+      timeout: {}
+      upstreamBlocked: {}
+      upstreamRateLimit: {}
+    fallback: {}
+    layer:
+      auth: {}
+      billing: {}
+      disk: {}
+      endpoint: {}
+      gateway: {}
+      provider: {}
+      streaming: {}
+common:
+  cancel: Anuluj
+  unknown: nieznane
+rpc:
+  requestFailed: żądanie nie powiodło się
+composer:
+  interruptHint: Ctrl+C, aby przerwać…
+  pasteCollapseHint: edycja wklejonego tekstu · Ctrl+P zwiń
+  pasteExpandHint: Ctrl+P rozwiń wklejkę do czytania / edycji
+  placeholders:
+    ask: Zapytaj mnie o cokolwiek…
+    config: Spróbuj „jak działa loader konfiguracji?”
+    explain: Spróbuj „wyjaśnij tę bazę kodu”
+    help: Spróbuj „/help” dla listy komend
+    lint: Spróbuj „napraw błędy lint”
+    refactor: Spróbuj „zrefaktoryzuj moduł uwierzytelniania”
+    test: Spróbuj „napisz test dla…”
+help:
+  commands:
+    clear: rozpocznij nową sesję
+    copy: kopiuj zaznaczenie lub ostatnią wiadomość asystenta
+    details: kontroluj poziom szczegółów transkryptu
+    help: pełna lista komend i skrótów
+    quit: wyjdź z Hermesa
+    resume: przełączaj aktywne sesje lub wznów wcześniejszą
+  commonCommands: Typowe komendy
+  hotkeys: Skróty
+  quickHelp: '? szybka pomoc'
+  quickHelpTail: '  ·  wpisz /help, by otworzyć pełny panel  ·  backspace, by zamknąć'
+status:
+  bgTasks: '{0} zad. tła'
+  compacting: kompresja
+  compressions: komp. {0}
+  devCredits: ' (kredyty deweloperskie)'
+  fast: szybki
+  mcpReloaded: MCP przeładowano po zmianie konfiguracji
+  paused: ⏸ wstrzymano
+  ready: gotowy
+  resumesWhenSubagentFinishes: ↩ wznowi, gdy subagent skończy
+  resumesWhenSubagentsFinish: ↩ wznowi, gdy {0} subagentów skończy
+  running: trwa…
+  sessionCount: '{0} sesja(-e)'
+  summoning: przywoływanie Hermesa…
+prompt:
+  approval:
+    always: Zawsze zezwól
+    deny: Odmów
+    once: Zezwól raz
+    pageEnd: Linie {0}–{1} z {2} (koniec) · naciśnij v, by wrócić na początek
+    pageMore: Linie {0}–{1} z {2} · naciśnij v, by zobaczyć resztę przed wyborem
+    session: Zezwól na tę sesję
+    tell: Nie, i powiedz Hermesowi, co zrobić zamiast tego
+    tellHint: wpisz, co Hermes ma zrobić zamiast tego · Enter odmów i wyślij · Esc
+      wróć
+    title: ⚠ wymagane zatwierdzenie
+  clarify:
+    confirmAndContinue: potwierdź i kontynuuj
+    hint: ↑/↓ wybierz · Enter {0} · Tab/Shift+Tab zmień pytanie · Esc/Ctrl+C anuluj
+    lockAnswer: ustal odpowiedź
+    other: Inne (wpisz odpowiedź)
+    skipped: (pominięto)
+    toggle: spacja przełącz
+    typingHint: Enter {0} · Esc wróć
+  confirm:
+    cancel: Nie
+hints:
+  applyCompletion: zastosuj uzupełnienie
+  arrows: uzupełnienia / edycja kolejki / historia
+  collapseAgents: zwiń agentów na żywo / przywróć podgląd
+  continuation: kontynuacja wieloliniowa (fallback)
+  copySelection: kopiuj zaznaczenie
+  copySelectionForwarded: kopiuj zaznaczenie, gdy terminal je przekazuje
+  ctrlC: kopiuj zaznaczenie / wyczyść szkic / przerwij / wyjdź
+  ctrlCMac: wyczyść szkic / przerwij / wyjdź
+  deleteWord: usuń słowo
+  discardDraft: odrzuć szkic (odtwórz przez ↑)
+  exit: wyjdź
+  expandAgents: rozwiń agentów na żywo (szkic zostaje zachowany)
+  homeEnd: początek / koniec linii
+  interpolate: wprowadź wyjście shell inline (np. „gałąź to {!git branch --show-current}”)
+  jumpWord: skocz słowo
+  killLine: usuń do początku / końca linii (powtórz dla kolejnych linii)
+  lineStartEnd: początek / koniec linii
+  modelPicker: otwórz wybór modelu (zachowuje szkic; stosuje się od następnej tury
+    w trakcie strumienia)
+  newline: wstaw nową linię
+  openEditor: otwórz $EDITOR (Alt+G jako alternatywa dla VSCode/Cursor)
+  paste: wklej tekst; /paste dołącza obraz ze schowka
+  pasteExpand: rozwiń / zwiń chip wklejonego tekstu (wysłane wklejki, gdy kompozytor
+    ich nie ma)
+  redraw: przerysuj / odśwież
+  rewindPicker: 'pusty kompozytor, bezczynnie: Esc, potem Esc przegląda wcześniejsze
+    prompty do edycji (/rewind)'
+  sessionSwitcher: otwórz przełącznik sesji na żywo (usuwa zakolejkowaną wiadomość
+    podczas edycji)
+  shell: uruchom komendę shell (np. !ls, !git status)
+  undoRedo: cofaj / ponawiaj edycje wejścia
+journey:
+  closeHint: Esc/q zamknij
+  confirmDelete: usunąć {0}? t/N
+  empty: Nic jeszcze nie nauczono — nauczone umiejętności i wspomnienia pojawią się
+    tutaj w miarę używania Hermesa.
+  error: 'błąd: {0}'
+  hint:
+    close: q zamknij
+    delete: d usuń
+    edit: e edytuj
+    item: ↑↓/jk przewijaj · PgUp/PgDn strona · e edytuj · d usuń · Esc/← wróć · q
+      zamknij
+    move: ↑↓/jk poruszaj
+    open: Enter/→ otwórz
+    topBottom: g/G góra/dół
+  loading: składanie mapy uczenia…
+  noDetail: Nie zapisano jeszcze dodatkowych szczegółów.
+  notice:
+    cannotEdit: nie można edytować
+    noChanges: brak zmian
+  slice:
+    memoriesOne: '{0} wspomnienie'
+    memoriesOther: '{0} wspomnienia'
+    skillsOne: '{0} umiejętność'
+    skillsOther: '{0} umiejętności'
+  subtitle: nauczone umiejętności i wspomnienia w czasie
+  title: Podróż

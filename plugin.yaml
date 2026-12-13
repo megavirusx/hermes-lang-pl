@@ -1,0 +1,7 @@
+name: hermes-lang-pl
+version: 1.0.3
+description: Polish (Polski) language pack for Hermes Agent - Desktop-first. Static UI strings only.
+provides_locales:
+  - id: pl
+    endonym: Polski
+    rtl: false

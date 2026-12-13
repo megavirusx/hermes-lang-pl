@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Kopie zapasowe i pliki tymczasowe
+*.bak
+*.bak-*
+*.bak[0-9]*
+*.orig
+*.rej
+*.tmp
+*.swp
+*~
+
+# Sekrety i konfiguracja lokalna
+.env
+.env.*
+*.pem
+*.key
+auth.json
+config.yaml
+secrets.*
+
+# Edytory i system
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Katalogi angielskie / klucze generowane (nie wersjonujemy)
+locales/en*.yaml
+locales/_keys*.json
+node_modules/
