@@ -17,7 +17,7 @@ Hermes Agent ma **dwa różne katalogi na wtyczki** — to najczęstszy błąd:
 
 ```bash
 # 1. Zainstaluj wtyczkę
-hermes plugins install https://github.com/TWOJ-LOGIN/hermes-lang-pl
+hermes plugins install https://github.com/megavirusx/hermes-lang-pl
 
 # 2. Przełącz język interfejsu na polski
 hermes config set display.language pl
@@ -77,7 +77,7 @@ hermes --restart
 ```bash
 # 1. Sprawdź listę zainstalowanych wtyczek
 hermes plugins list
-# Powinno pojawić się: hermes-lang-pl  0.3.0  Polish (Polski) language pack
+# Powinno pojawić się: hermes-lang-pl  1.0.3  Polish (Polski) language pack
 
 # 2. Sprawdź dostępne języki
 hermes config get display.language
@@ -119,7 +119,7 @@ hermes-lang-pl/
 **Kluczowy fragment `plugin.yaml`:**
 ```yaml
 name: hermes-lang-pl
-version: 0.3.0
+version: 1.0.3
 description: Polish (Polski) language pack for Hermes Agent
 provides_locales:
   - id: pl
@@ -144,9 +144,9 @@ hermes config set display.language pl
 
 ---
 
-## 📝 Uwagi do wersji v0.3.0
+## 📝 Uwagi do wersji 1.0.3
 
-- **Zakres:** Pełny — 5665 kluczy Desktop (100% katalogu) i 1445/1445 kluczy TUI (100%), plus core
+- **Zakres:** Desktop 7480/7480 kluczy (100% katalogu), TUI 1277 kluczy, core 669 kluczy; zgodność z Hermes Agent v1.0.3
 - **Filozofia:** Brakujące klucze = angielski (fallback), **nie** błędne tłumaczenie
 - **Jakość:** Pełne diakrytyczne, wielkie litery zdaniowo, wielokropek "…", glosariusz (provider→dostawca, skill→umiejętność, pets→pupile, billing→płatności)
 - **Walidacja:** `python tools/validate.py` (wymaga PyYAML), `python tools/coverage.py --en <en.desktop.yaml> --pl locales/pl.desktop.yaml`
