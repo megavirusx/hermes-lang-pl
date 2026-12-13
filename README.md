@@ -60,6 +60,10 @@ hermes plugins upgrade hermes-lang-pl
 
 Szczegóły i rozwiązywanie problemów: [`INSTALL_PL.md`](INSTALL_PL.md).
 
+### Instalacja przez agenta Hermes
+
+Agent Hermes może pobrać i zainstalować pakiet samodzielnie. Wystarczy mu wskazać instrukcję: [`AGENT_INSTALL.md`](AGENT_INSTALL.md) (surowy adres: `https://raw.githubusercontent.com/megavirusx/hermes-lang-pl/main/AGENT_INSTALL.md`).
+
 ## Walidacja
 
 ```bash
